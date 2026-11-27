@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="pt-BR" class="carregando inicio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Educação Sem Fronteiras · Faculdade Serra Dourada</title>
+  <meta name="description" content="Projeto de extensão da Faculdade Serra Dourada que leva educação, saúde e cidadania à Aldeia Mïratu e aprende com os saberes da comunidade.">
+  <meta name="theme-color" content="#1a1613">
+  <link rel="icon" href="/educacaosemfronteiras/favicon.svg" type="image/svg+xml">
+  <style>html,body{background:#1a1613;margin:0}html.carregando{overflow:hidden}html.inicio .nav,.palco__gl{opacity:0}html:not(.estilo) body{visibility:hidden}html:not(.estilo) *{transition:none!important}</style>
+  <script type="module" crossorigin src="/educacaosemfronteiras/assets/index-D-1BTAxV.js"></script>
+  <link rel="stylesheet" crossorigin href="/educacaosemfronteiras/assets/index-Bv9OhSGi.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-aviao" viewBox="0 0 24 24">
+      <path fill="currentColor" transform="rotate(45 12 12)" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+    </symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+  </svg>
+
+  <!-- capa da apresentação (sai no primeiro gesto; ?capa=0 para abrir direto no site) -->
+  <section class="capa" aria-label="Capa">
+    <div class="capa__painel">
+      <p class="capa__topo"><strong>Projeto de extensão 2026.2</strong>Prof. Rafael Alfaia e Prof.ª Morgana Silva</p>
+      <p class="capa__titulo"><span>Educação</span><span>Sem Fronteiras</span></p>
+      <p class="capa__sub">Levando ensino a comunidades indígenas</p>
+      <div class="capa__marcas">
+        <img class="capa__selo" src="/educacaosemfronteiras/img/capa/selo.webp" alt="Selo do projeto Educação Sem Fronteiras, projeto de extensão 2026.2" width="560" height="560" fetchpriority="high">
+        <img class="capa__faculdade" src="/educacaosemfronteiras/img/capa/faculdade.webp" alt="Faculdade Serra Dourada" width="1000" height="487">
+      </div>
+      <div class="capa__pe">
+        <p class="capa__frase">“A universidade atravessa o rio para ensinar e para aprender.”</p>
+        <button class="capa__ir btn-aviao" type="button" aria-label="Começar a apresentação">
+          <svg aria-hidden="true"><use href="#i-aviao"/></svg>
+        </button>
+      </div>
+    </div>
+    <img class="capa__figura" src="/educacaosemfronteiras/img/capa/indigena.webp" alt="" width="900" height="900" fetchpriority="high">
+  </section>
+
+  <header class="nav">
+    <a class="nav__marca" href="#" data-ir="abertura" aria-label="Educação Sem Fronteiras, voltar à capa">Sem Fronteiras</a>
+    <nav class="nav__links" aria-label="Seções">
+      <a class="picote" href="#acao" data-ir="destinos">O processo</a>
+      <a class="picote" href="#equipe" data-ir="mundo">Equipe</a>
+      <a class="picote" href="#resultados" data-ir="cartao">Resultados</a>
+      <a class="picote" href="#proxima" data-ir="fecho">Próxima edição</a>
+    </nav>
+    <div class="nav__contato">
+      <span>Projeto de extensão</span>
+      <a class="picote" href="#creditos">Faculdade Serra Dourada</a>
+    </div>
+    <a class="nav__aviao btn-aviao" href="#proxima" data-ir="fecho" aria-label="Próxima edição">
+      <svg aria-hidden="true"><use href="#i-aviao"/></svg>
+    </a>
+  </header>
+
+  <main>
+    <div class="palco">
+      <div class="palco__palavra" aria-hidden="true"><span>Xingu</span></div>
+      <canvas class="palco__gl" aria-hidden="true"></canvas>
+      <canvas class="palco__rotas" aria-hidden="true"></canvas>
+
+      <!-- 1 · abertura -->
+      <section class="cena abertura" aria-label="Início">
+        <div class="abertura__topo">
+          <h1 class="titulo abertura__titulo" data-linhas>Educação Sem Fronteiras</h1>
+          <p class="abertura__sub" data-linhas>Saberes que se encontram</p>
+        </div>
+        <div class="abertura__janelas" aria-hidden="true"></div>
+        <div class="abertura__pe">
+          <p class="abertura__esq" data-linhas>Saúde e cultura<br>na Aldeia Mïratu.</p>
+          <div class="par-cta abertura__cta">
+            <a class="btn" href="#acao" data-ir="destinos">
+              <span class="btn__txt"><span>Conhecer a ação</span><span aria-hidden="true">Conhecer a ação</span></span>
+            </a>
+            <a class="btn-aviao" href="#proxima" data-ir="fecho" aria-label="Próxima edição">
+              <svg aria-hidden="true"><use href="#i-aviao"/></svg>
+            </a>
+          </div>
+          <p class="abertura__dir" data-linhas>Extensão da Faculdade<br>Serra Dourada.</p>
+        </div>
+      </section>
+
+      <!-- 2 · pela janela -->
+      <section class="cena voo" aria-label="A proposta">
+        <p class="criterio" data-criterio="1"><span class="criterio__n" aria-hidden="true">1</span><span class="criterio__txt"><b>Critério 1 · Relevância social</b><span>Demanda real: a própria aldeia nos convidou</span></span></p>
+        <h2 class="titulo voo__titulo" data-linhas>Segunda edição,<br>a convite da aldeia.</h2>
+        <p class="voo__texto" data-linhas>Desta vez, a Aldeia Mïratu nos chamou para atravessar o rio.<br>Para cuidar, ensinar e também aprender.</p>
+      </section>
+
+      <!-- 3 · a ação (os cards) -->
+      <section class="cena destinos" id="acao" aria-label="O processo: do planejamento à ação na Aldeia Mïratu">
+        <article class="card" data-tipo="destino">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/destino-ilhas.webp" alt="Ilha de mata cercada de água, vista de cima: o destino da ação" decoding="async"></div>
+          <div class="card__sombra"></div>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Mïratu</h2>
+            <p class="card__frase" data-linhas>Aldeia Mïratu, no Xingu:<br>o destino da segunda edição.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">21 de novembro</p>
+            <p class="card__preco">um dia inteiro dentro da aldeia</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="nao-sei">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="planejar">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/planejamento.webp" alt="Acadêmicos e professores reunidos em sala no encontro de planejamento" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="2"><span class="criterio__n" aria-hidden="true">2</span><span class="criterio__txt"><b>Critério 2 · Planejamento e organização</b><span>6 encontros com todos os cursos</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Planejar</h2>
+            <p class="card__frase" data-linhas>Reuniões de alinhamento e planejamento<br>com todos os cursos envolvidos.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 1</p>
+            <p class="card__preco">6 encontros, de 21/09 a 16/11</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="nao-sei">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="arrecadar">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/arrecadacao.webp" style="object-position: 50% 55%" alt="Brinquedos arrecadados espalhados pelo chão: bonecas, carrinhos, bolas e jogos" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="2"><span class="criterio__n" aria-hidden="true">2</span><span class="criterio__txt"><b>Critério 2 · Planejamento e organização</b><span>Recursos: mais de 300 kits organizados</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Arrecadar</h2>
+            <p class="card__frase" data-linhas>Mais de 300 kits: higiene bucal,<br>material escolar, cozinha e brinquedos.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 2</p>
+            <p class="card__preco">mais de 300 kits montados</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="doacoes">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="proteger">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/onibus.webp" alt="Acadêmicos sentados no ônibus a caminho da ação" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="2"><span class="criterio__n" aria-hidden="true">2</span><span class="criterio__txt"><b>Critério 2 · Planejamento e organização</b><span>Seguro, logística e alimentação dentro da lei</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Proteger</h2>
+            <p class="card__frase" data-linhas>Seguro de vida, logística e alimentação<br>credenciada, dentro dos requisitos legais.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 3</p>
+            <p class="card__preco">cuidado com cada aluno</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="nao-sei">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="chegada">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/chegada-maloca.webp" style="object-position: 50% 60%" alt="A grande maloca de palha da Aldeia Mïratu" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="2"><span class="criterio__n" aria-hidden="true">2</span><span class="criterio__txt"><b>Critério 2 · Planejamento e organização</b><span>Cronograma cumprido: ação em 21/11</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Chegada<br>na aldeia</h2>
+            <p class="card__frase" data-linhas>Em 21 de novembro, depois do ônibus<br>e do barco, a faculdade chega à Aldeia Mïratu.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 4</p>
+            <p class="card__preco">21/11, ônibus e barco</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="nao-sei">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="saude">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/acoes-saude.webp" style="object-position: 50% 55%" alt="Acadêmicos atendendo moradores em várias mesas na escola da aldeia" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="3"><span class="criterio__n" aria-hidden="true">3</span><span class="criterio__txt"><b>Critério 3 · Metodologia e inovação</b><span>Ação multidisciplinar na aldeia</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Saúde</h2>
+            <p class="card__frase" data-linhas>Ações em saúde para a comunidade,<br>cada curso dentro da sua área.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 5</p>
+            <p class="card__preco">ações em saúde na aldeia</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saude">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="enfermagem">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/enfermagem.webp" style="object-position: 50% 32%" alt="Acadêmico de Enfermagem preenche ficha com um morador da aldeia" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="3"><span class="criterio__n" aria-hidden="true">3</span><span class="criterio__txt"><b>Critério 3 · Metodologia e inovação</b><span>Cada curso atua na sua competência</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Enfermagem</h2>
+            <p class="card__frase" data-linhas>Acadêmicos de Enfermagem levando<br>cuidado e orientação à comunidade.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Saúde</p>
+            <p class="card__preco">Enfermagem</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saude">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="biomedicina">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/biomedicina.webp" style="object-position: 50% 78%" alt="Acadêmica de Biomedicina faz exame na mão de uma moradora" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="3"><span class="criterio__n" aria-hidden="true">3</span><span class="criterio__txt"><b>Critério 3 · Metodologia e inovação</b><span>Cada curso atua na sua competência</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Biomedicina</h2>
+            <p class="card__frase" data-linhas>Acadêmicos de Biomedicina com ações<br>de saúde junto às famílias.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Saúde</p>
+            <p class="card__preco">Biomedicina</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saude">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="odontologia">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/odontologia.webp" style="object-position: 50% 52%" alt="Acadêmica faz atendimento odontológico em uma menina com cocar" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="3"><span class="criterio__n" aria-hidden="true">3</span><span class="criterio__txt"><b>Critério 3 · Metodologia e inovação</b><span>Cada curso atua na sua competência</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Odontologia</h2>
+            <p class="card__frase" data-linhas>Saúde bucal com atendimento<br>e orientação para as crianças.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Saúde</p>
+            <p class="card__preco">Odontologia</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saude">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="direito">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/direito.webp" style="object-position: 50% 55%" alt="Acadêmicos de Direito conversam com um morador à mesa" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="3"><span class="criterio__n" aria-hidden="true">3</span><span class="criterio__txt"><b>Critério 3 · Metodologia e inovação</b><span>Cidadania: esclarecimentos jurídicos</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Direito</h2>
+            <p class="card__frase" data-linhas>Esclarecimentos jurídicos<br>e orientação sobre direitos.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Cidadania</p>
+            <p class="card__preco">Direito</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="educacao">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="apresentacao">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/aprender.webp" style="object-position: 50% 58%" alt="Dança na grande maloca da aldeia, com acadêmicos e comunidade" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="4"><span class="criterio__n" aria-hidden="true">4</span><span class="criterio__txt"><b>Critério 4 · Envolvimento e participação</b><span>A comunidade conduz, a universidade aprende</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Apresentação<br>cultural</h2>
+            <p class="card__frase" data-linhas>Danças e pinturas apresentadas<br>pela comunidade na grande maloca.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 6</p>
+            <p class="card__preco">a comunidade conduz, a universidade aprende</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saberes">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="artesanato">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/artesanato.webp" style="object-position: 50% 50%" alt="Camisetas com grafismos e colares de miçanga feitos na aldeia" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="4"><span class="criterio__n" aria-hidden="true">4</span><span class="criterio__txt"><b>Critério 4 · Envolvimento e participação</b><span>Saberes ensinados pela própria aldeia</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Artesanato</h2>
+            <p class="card__frase" data-linhas>Miçangas, grafismos e estampas<br>feitos e ensinados pela comunidade.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Vivência</p>
+            <p class="card__preco">saberes da aldeia</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saberes">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="farinha">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/farinha.webp" style="object-position: 50% 60%" alt="Acadêmico mexe a farinha com a pá no grande forno da aldeia" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="4"><span class="criterio__n" aria-hidden="true">4</span><span class="criterio__txt"><b>Critério 4 · Envolvimento e participação</b><span>Aprender fazendo, junto com a comunidade</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Fazendo<br>farinha</h2>
+            <p class="card__frase" data-linhas>Da mandioca à farinha: os acadêmicos<br>aprendem no forno da aldeia.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Vivência</p>
+            <p class="card__preco">aprender fazendo</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="saberes">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="rio">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/barco.webp" style="object-position: 50% 80%" alt="Barco com acadêmicos atravessando o rio" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="3"><span class="criterio__n" aria-hidden="true">3</span><span class="criterio__txt"><b>Critério 3 · Metodologia e inovação</b><span>A vivência no território como método</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Atravessando<br>o rio</h2>
+            <p class="card__frase" data-linhas>De barco, o rio também faz parte<br>do caminho e da vivência.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Vivência</p>
+            <p class="card__preco">a travessia do rio</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="nao-sei">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+        <article class="card" data-tipo="partilhar">
+          <div class="card__foto"><img src="/educacaosemfronteiras/img/acao/partilhar.webp" style="object-position: 50% 40%" alt="Crianças da aldeia com um carrinho de brinquedo e colares de miçanga" loading="lazy" decoding="async" onerror="this.hidden=true"></div>
+          <div class="card__sombra"></div>
+          <p class="criterio" data-criterio="5"><span class="criterio__n" aria-hidden="true">5</span><span class="criterio__txt"><b>Critério 5 · Impactos e continuidade</b><span>Mais de 300 kits entregues às famílias</span></span></p>
+          <div class="card__texto">
+            <h2 class="titulo card__titulo" data-linhas>Partilhar</h2>
+            <p class="card__frase" data-linhas>Os kits chegam às famílias:<br>escola, higiene, cozinha e brincadeira.</p>
+          </div>
+          <div class="card__vidro">
+            <p class="card__dias">Etapa 7</p>
+            <p class="card__preco">entregues na aldeia</p>
+            <a class="card__ir" href="#proxima" data-ir="fecho" data-tipo-escolhe="doacoes">Próxima edição <svg aria-hidden="true"><use href="#i-seta"/></svg></a>
+          </div>
+        </article>
+      </section>
+
+      <!-- 4 · território -->
+      <section class="cena mundo" id="equipe" aria-label="A equipe na Aldeia Mïratu">
+        <p class="criterio" data-criterio="4"><span class="criterio__n" aria-hidden="true">4</span><span class="criterio__txt"><b>Critério 4 · Envolvimento e participação</b><span>Muitos cursos e a comunidade, juntos</span></span></p>
+        <div class="mundo__foto"><img src="/educacaosemfronteiras/img/acao/grupo.webp" alt="Acadêmicos, professores e comunidade reunidos sob a grande maloca, de braços para cima" width="2400" height="1800" loading="lazy" decoding="async"></div>
+        <p class="mundo__esq" data-linhas>Uma aldeia no Xingu,<br>muitos cursos juntos.</p>
+        <p class="mundo__dir" data-linhas>Saberes que atravessam<br>qualquer fronteira.</p>
+        <div class="par-cta mundo__cta">
+          <a class="btn" href="#resultados" data-ir="cartao">
+            <span class="btn__txt"><span>Ver os resultados</span><span aria-hidden="true">Ver os resultados</span></span>
+          </a>
+          <a class="btn-aviao" href="#proxima" data-ir="fecho" aria-label="Próxima edição">
+            <svg aria-hidden="true"><use href="#i-aviao"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5 · resultados: o papel impresso sobre o mapa, com os atendimentos da ação -->
+      <section class="cena cartao" id="resultados" aria-label="Resultados: atendimentos na Aldeia Mïratu">
+        <p class="criterio" data-criterio="5"><span class="criterio__n" aria-hidden="true">5</span><span class="criterio__txt"><b>Critério 5 · Impactos e continuidade</b><span>Resultados: 130 atendimentos em um dia</span></span></p>
+        <div class="bilhete">
+          <div class="bilhete__papel">
+            <canvas class="bilhete__mapa" aria-hidden="true"></canvas>
+            <div class="bilhete__corpo">
+              <div class="bilhete__cab">
+                <span class="bilhete__marca">Sem Fronteiras</span>
+                <h2 class="bilhete__tit">Atendimentos na aldeia</h2>
+                <span class="bilhete__tipo">21/11 · Aldeia Mïratu</span>
+              </div>
+              <div class="grafico">
+                <p class="grafico__rot">Por curso</p>
+                <ol class="grafico__lista">
+                  <li class="barra" style="--v:1.000">
+                    <span class="barra__nome">Enfermagem</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="60">60</b><small class="barra__pct">atendimentos · 46%</small></span>
+                  </li>
+                  <li class="barra" style="--v:0.633">
+                    <span class="barra__nome">Odontologia</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="38">38</b><small class="barra__pct">pacientes · 29%</small></span>
+                  </li>
+                  <li class="barra" style="--v:0.367">
+                    <span class="barra__nome">Biomedicina</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="22">22</b><small class="barra__pct">atendimentos · 17%</small></span>
+                  </li>
+                  <li class="barra" style="--v:0.167">
+                    <span class="barra__nome">Direito</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="10">10</b><small class="barra__pct">atendimentos · 8%</small></span>
+                  </li>
+                </ol>
+                <div class="grafico__detalhe">
+                  <p class="grafico__rot">Odontologia em detalhe · 68 procedimentos em 38 pacientes</p>
+                  <ol class="grafico__mini">
+                  <li class="barra" style="--v:1.000">
+                    <span class="barra__nome">Profilaxia e flúor</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="28">28</b></span>
+                  </li>
+                  <li class="barra" style="--v:0.536">
+                    <span class="barra__nome">Radiografia</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="15">15</b></span>
+                  </li>
+                  <li class="barra" style="--v:0.357">
+                    <span class="barra__nome">Restauração</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="10">10</b></span>
+                  </li>
+                  <li class="barra" style="--v:0.286">
+                    <span class="barra__nome">Raspagem</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="8">8</b></span>
+                  </li>
+                  <li class="barra" style="--v:0.250">
+                    <span class="barra__nome">Exodontia</span>
+                    <span class="barra__trilho" aria-hidden="true"><span class="barra__fill"></span></span>
+                    <span class="barra__num"><b data-flap="7">7</b></span>
+                  </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <div class="bilhete__lado">
+              <p class="total__rot">Total geral</p>
+              <p class="total__num" data-flap="130">130</p>
+              <p class="total__txt">atendimentos em um dia na Aldeia Mïratu</p>
+              <dl class="total__dados">
+                <div><dt>Cursos</dt><dd>4</dd></div>
+                <div><dt>Procedimentos odontológicos</dt><dd>68</dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 · a noite e o fecho: a próxima edição -->
+      <section class="cena fecho" id="proxima" aria-label="Próxima edição">
+        <p class="criterio" data-criterio="5"><span class="criterio__n" aria-hidden="true">5</span><span class="criterio__txt"><b>Critério 5 · Impactos e continuidade</b><span>Continuidade: segunda edição, a próxima já vem</span></span></p>
+        <div class="fecho__topo">
+          <h2 class="titulo fecho__titulo" data-linhas>Vem mais por aí.</h2>
+          <p class="fecho__sub" data-linhas>No semestre que vem, a próxima edição traz mais novidades.</p>
+        </div>
+        <div class="form fecho__painel">
+          <img class="form__papagaio" src="/educacaosemfronteiras/img/essencia/papagaio.webp" alt="" width="640" height="640" decoding="async">
+          <div class="fecho__marca">
+            <p class="fecho__rot">Próxima edição</p>
+            <p class="fecho__ano">2027.1</p>
+          </div>
+          <p class="fecho__txt">Novas ações, novos cursos e mais saberes para trocar com a comunidade da aldeia.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="rodape" id="creditos">
+    <div class="rodape__fim">
+      <div class="rodape__texto">
+        <p class="rodape__obrigado">Obrigado.</p>
+        <p class="rodape__frase">Educação e saúde que encontram <br>saberes mais antigos que a universidade.</p>
+        <p class="rodape__legal">Educação Sem Fronteiras · Faculdade Serra Dourada · Projeto de extensão 2026.2 <br>Prof. Rafael Alfaia e Prof.ª Morgana Silva, com a comunidade da Aldeia Mïratu</p>
+      </div>
+      <img class="rodape__retrato" src="/educacaosemfronteiras/img/essencia/indigena-grande.webp" alt="Retrato de uma jovem indígena de perfil, com pintura no rosto e faixa de miçangas no cabelo" width="992" height="992" loading="lazy" decoding="async">
+    </div>
+    <div class="rodape__gravura">
+      <img src="/educacaosemfronteiras/img/rodape-gravura.webp" alt="Gravura em creme com rio, ilhas, mata e serras" width="1560" height="505" loading="lazy" decoding="async">
+    </div>
+  </footer>
+
+</body>
+</html>

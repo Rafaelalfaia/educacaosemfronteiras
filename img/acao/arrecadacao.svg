@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <!-- Ilustração dos kits arrecadados (higiene bucal, escolar, cozinha e brinquedos) para o card "Arrecadar".
+       Desenho do site, não é foto: troque por uma foto real dos kits quando houver. -->
+  <defs>
+    <radialGradient id="fundo" cx="58%" cy="42%" r="75%">
+      <stop offset="0" stop-color="#3a2b20"/>
+      <stop offset="0.55" stop-color="#241b15"/>
+      <stop offset="1" stop-color="#15110e"/>
+    </radialGradient>
+    <radialGradient id="luz" cx="60%" cy="35%" r="40%">
+      <stop offset="0" stop-color="#f6cf98" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#f6cf98" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grafismo" width="48" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 18 12 6l12 12 12-12 12 12" fill="none" stroke="#d65234" stroke-opacity="0.13" stroke-width="2"/>
+      <path d="M24 7.2 28.4 12 24 16.8 19.6 12z" fill="#d65234" fill-opacity="0.13"/>
+    </pattern>
+    <linearGradient id="caixa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4a46a"/>
+      <stop offset="1" stop-color="#b9864d"/>
+    </linearGradient>
+    <linearGradient id="caixaLado" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a87743"/>
+      <stop offset="1" stop-color="#8c6033"/>
+    </linearGradient>
+    <linearGradient id="panela" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5d5a57"/>
+      <stop offset="0.45" stop-color="#8f8b86"/>
+      <stop offset="1" stop-color="#4a4744"/>
+    </linearGradient>
+    <filter id="sombra" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#fundo)"/>
+  <rect width="1600" height="1000" fill="url(#grafismo)"/>
+  <rect width="1600" height="1000" fill="url(#luz)"/>
+
+  <!-- mesa -->
+  <path d="M260 700 Q800 650 1440 700 L1500 1000 H200 Z" fill="#2e231b"/>
+  <path d="M260 700 Q800 650 1440 700" fill="none" stroke="#4a3727" stroke-width="4"/>
+  <ellipse cx="900" cy="705" rx="560" ry="34" fill="#000" opacity="0.35"/>
+
+  <g filter="url(#sombra)">
+    <!-- cadernos (escolar) -->
+    <g transform="translate(430 560) rotate(-4)">
+      <rect x="0" y="80" width="230" height="40" rx="5" fill="#4f8a5b"/>
+      <rect x="10" y="40" width="230" height="40" rx="5" fill="#e9b949"/>
+      <rect x="-6" y="0" width="230" height="40" rx="5" fill="#d65234"/>
+      <rect x="-6" y="0" width="18" height="40" fill="#9c3420"/>
+      <rect x="10" y="40" width="18" height="40" fill="#b08a2a"/>
+      <rect x="0" y="80" width="18" height="40" fill="#3b6845"/>
+      <rect x="40" y="12" width="120" height="6" rx="3" fill="#f4efe7" opacity="0.8"/>
+    </g>
+    <!-- lápis em cima dos cadernos -->
+    <g transform="translate(470 540) rotate(-12)">
+      <rect x="0" y="0" width="190" height="14" rx="3" fill="#e9b949"/>
+      <path d="M190 0 L218 7 L190 14 Z" fill="#e8c9a0"/><path d="M211 5.2 L218 7 L211 8.8 Z" fill="#1b1714"/>
+      <rect x="-14" y="0" width="16" height="14" rx="3" fill="#d65234"/>
+    </g>
+    <g transform="translate(500 520) rotate(-3)">
+      <rect x="0" y="0" width="170" height="13" rx="3" fill="#35b9c4"/>
+      <path d="M170 0 L196 6.5 L170 13 Z" fill="#e8c9a0"/><path d="M190 5 L196 6.5 L190 8 Z" fill="#1b1714"/>
+    </g>
+
+    <!-- caixas dos kits -->
+    <g>
+      <path d="M690 420 H990 L1030 395 V650 L990 690 H690 Z" fill="url(#caixaLado)"/>
+      <rect x="690" y="420" width="300" height="270" rx="6" fill="url(#caixa)"/>
+      <path d="M690 420 L730 395 H1030 L990 420 Z" fill="#e0b883"/>
+      <rect x="822" y="420" width="36" height="270" fill="#ecd9b2" opacity="0.8"/>
+      <circle cx="760" cy="600" r="34" fill="#f2ede4"/>
+      <path d="M744 600 h32 M760 584 v32" stroke="#d65234" stroke-width="8" stroke-linecap="round"/>
+      <rect x="900" y="590" width="60" height="10" rx="5" fill="#8c6033" opacity="0.6"/>
+      <rect x="900" y="610" width="40" height="10" rx="5" fill="#8c6033" opacity="0.6"/>
+    </g>
+    <g>
+      <path d="M735 270 H955 L985 250 V400 L955 425 H735 Z" fill="url(#caixaLado)"/>
+      <rect x="735" y="270" width="220" height="155" rx="6" fill="url(#caixa)"/>
+      <path d="M735 270 L765 250 H985 L955 270 Z" fill="#e0b883"/>
+      <rect x="828" y="270" width="30" height="155" fill="#ecd9b2" opacity="0.8"/>
+      <!-- etiqueta: dente -->
+      <circle cx="785" cy="355" r="26" fill="#f2ede4"/>
+      <path d="M772 343 q13 -9 26 0 q2 14 -4 30 q-4 6 -6 -6 q-3 -8 -6 0 q-3 12 -7 6 q-6 -16 -3 -30z" fill="#35b9c4"/>
+    </g>
+
+    <!-- escova e pasta de dentes (higiene bucal) -->
+    <g transform="translate(985 330) rotate(18)">
+      <rect x="0" y="0" width="20" height="230" rx="10" fill="#35b9c4"/>
+      <rect x="-3" y="-60" width="26" height="70" rx="8" fill="#2a8f98"/>
+      <g fill="#f4efe7"><rect x="-2" y="-58" width="5" height="22" rx="2"/><rect x="6" y="-58" width="5" height="22" rx="2"/><rect x="14" y="-58" width="5" height="22" rx="2"/></g>
+    </g>
+    <g transform="translate(1030 470) rotate(-8)">
+      <path d="M0 0 H150 Q170 0 170 20 V60 Q170 80 150 80 H0 L-24 64 V16 Z" fill="#f4efe7"/>
+      <rect x="150" y="12" width="44" height="56" rx="8" fill="#d65234"/>
+      <rect x="20" y="22" width="90" height="12" rx="6" fill="#35b9c4"/>
+      <rect x="20" y="44" width="60" height="10" rx="5" fill="#d65234" opacity="0.7"/>
+    </g>
+
+    <!-- panela e colher de pau (cozinha) -->
+    <g transform="translate(1120 540)">
+      <rect x="-40" y="40" width="40" height="16" rx="8" fill="#4a4744"/>
+      <rect x="230" y="40" width="40" height="16" rx="8" fill="#4a4744"/>
+      <path d="M0 30 H230 V130 Q230 150 210 150 H20 Q0 150 0 130 Z" fill="url(#panela)"/>
+      <ellipse cx="115" cy="30" rx="122" ry="18" fill="#6e6a66"/>
+      <ellipse cx="115" cy="24" rx="110" ry="14" fill="#8f8b86"/>
+      <rect x="100" y="-4" width="30" height="14" rx="7" fill="#3a3735"/>
+    </g>
+    <g transform="translate(1160 470) rotate(-28)">
+      <rect x="0" y="0" width="14" height="190" rx="7" fill="#c9915a"/>
+      <ellipse cx="7" cy="-18" rx="20" ry="30" fill="#c9915a"/>
+    </g>
+
+    <!-- bola -->
+    <g transform="translate(1390 620)">
+      <circle r="66" fill="#e9b949"/>
+      <path d="M-66 0 A66 66 0 0 1 66 0 A66 20 0 0 1 -66 0z" fill="#d65234"/>
+      <path d="M-20 -63 Q20 0 -20 63" fill="none" stroke="#35b9c4" stroke-width="12"/>
+      <circle cx="-22" cy="-26" r="14" fill="#fff" opacity="0.35"/>
+    </g>
+
+    <!-- carrinho -->
+    <g transform="translate(560 650)">
+      <path d="M0 40 H160 V20 Q160 10 150 10 H120 L95 -14 H45 L25 10 H10 Q0 10 0 20 Z" fill="#35b9c4"/>
+      <path d="M50 -6 H90 L108 10 H34 Z" fill="#cfeef1"/>
+      <circle cx="38" cy="44" r="18" fill="#1b1714"/><circle cx="38" cy="44" r="7" fill="#8f8b86"/>
+      <circle cx="124" cy="44" r="18" fill="#1b1714"/><circle cx="124" cy="44" r="7" fill="#8f8b86"/>
+    </g>
+
+    <!-- ursinho em cima das caixas -->
+    <g transform="translate(860 170)">
+      <circle cx="-34" cy="-50" r="20" fill="#a86a3c"/><circle cx="34" cy="-50" r="20" fill="#a86a3c"/>
+      <circle cx="-34" cy="-50" r="9" fill="#e0a77a"/><circle cx="34" cy="-50" r="9" fill="#e0a77a"/>
+      <ellipse cx="0" cy="40" rx="52" ry="58" fill="#a86a3c"/>
+      <ellipse cx="0" cy="52" rx="30" ry="34" fill="#e0a77a"/>
+      <circle cx="0" cy="-18" r="46" fill="#b87444"/>
+      <ellipse cx="0" cy="0" rx="20" ry="15" fill="#e0a77a"/>
+      <circle cx="-16" cy="-26" r="5" fill="#1b1714"/><circle cx="16" cy="-26" r="5" fill="#1b1714"/>
+      <ellipse cx="0" cy="-6" rx="7" ry="5" fill="#1b1714"/>
+      <path d="M-14 50 h28" stroke="#d65234" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
